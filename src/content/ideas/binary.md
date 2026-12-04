@@ -2,7 +2,7 @@
 name: Binary
 domains: [computer-science]
 student_summary: Storing numbers, pictures, and more using only 0s and 1s.
-related: []
+related: [compression, error-detection]
 ---
 
 ## What's really going on
