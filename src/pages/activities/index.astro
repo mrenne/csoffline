@@ -17,3 +17,12 @@ const s = await site();
     </section>
   ))}
 </Base>
+
+<style>
+  /* Activity cards match the logo's beige. Cards on orange bands are always light; cards on
+     paper bands are beige in light mode and keep the dark surface in dark mode. */
+  .on-orange :global(.card) { --surface: var(--beige); background: var(--beige); }
+  @media (prefers-color-scheme: light) {
+    .on-paper :global(.card) { --surface: var(--beige); background: var(--beige); }
+  }
+</style>
