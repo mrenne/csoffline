@@ -111,6 +111,8 @@ const s = await site();
     border-radius: 999px; background: var(--orange); transform: rotate(-1.5deg);
   }
   .lead { font-size: 1.2rem; max-width: 46ch; }
+  /* Homepage tiles on the orange bands match the logo's beige. */
+  .on-orange .card { --surface: var(--beige); background: var(--beige); }
   .actions { display: flex; flex-wrap: wrap; gap: 18px; margin-top: 30px; }
   .hero-art { max-width: 360px; width: 100%; height: auto; justify-self: center; border: 3px solid var(--ink); border-radius: 32px; box-shadow: var(--shadow); transform: rotate(3deg); }
   @media (prefers-reduced-motion: no-preference) {
